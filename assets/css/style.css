@@ -1,0 +1,157 @@
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+.login-card {
+    width: 100%;
+    max-width: 480px;
+    background: white;
+    padding: 45px 40px;
+    border-radius: 18px;
+    box-shadow: 0 6px 28px rgba(0,0,0,0.08);
+    text-align: center;
+}
+
+/* SUBTITLE */
+.subtitle {
+    font-size: 14px;
+    color: #6b7280;
+    margin-bottom: 4px;
+}
+
+/* JUDUL LOGIN */
+.login-title {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: #111827;
+}
+
+/* LOGO KAMPUS */
+.login-logo {
+    width: 135px;
+    margin: 0 auto 20px;
+}
+
+/* GARIS PEMISAH */
+.divider {
+    width: 100%;
+    height: 1px;
+    background: #e5e7eb;
+    margin: 20px 0;
+}
+
+/* INPUT STYLE */
+.input-dark {
+    width: 100%;
+    display: block;
+    padding: 16px 18px;
+    background: #2f3a45;
+    border-radius: 10px;
+    border: none;
+    margin-bottom: 18px;
+    color: white;
+    font-size: 15px;
+    outline: none;
+}
+
+.input-dark::placeholder {
+    color: #9ca3af;
+}
+
+/* REMEMBER + FORGOT */
+.options-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.remember-box {
+    display: flex;
+    gap: 7px;
+    align-items: center;
+    color: #374151;
+    font-size: 14px;
+}
+
+.forgot-link {
+    font-size: 14px;
+    font-weight: 500;
+    color: #2563eb;
+}
+
+/* TOMBOL LOGIN */
+.btn-pill {
+    width: 100%;
+    padding: 15px;
+    background: #2563eb;
+    color: white;
+    border-radius: 35px;
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 18px;
+    transition: 0.2s;
+}
+
+.btn-pill:hover {
+    opacity: 0.9;
+    transform: translateY(-2px);
+}
+
+/* SIGNUP */
+.signup-text {
+    color: #6b7280;
+    font-size: 14px;
+}
+
+.signup-link {
+    font-weight: 600;
+    color: #2563eb;
+}
+
+/* POLICY TEXT */
+.policy-text {
+    margin-top: 22px;
+    color: #9ca3af;
+    font-size: 12px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* STYLE SELECT SAMA DENGAN INPUT */
+select.input-dark {
+    width: 100%;
+    display: block;
+    padding: 16px 18px;
+    background: #2f3a45;
+    border-radius: 10px;
+    border: none;
+    margin-bottom: 18px;
+    color: white;
+    font-size: 15px;
+    outline: none;
+}
+select.input-dark option {
+    background: #2f3a45;
+}
+
+.bg-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4);
+}
+
+.right-panel {
+    width: 36rem;
+}
+
+.left-image {
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+}

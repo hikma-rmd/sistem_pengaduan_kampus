@@ -1,0 +1,413 @@
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #F3F7F5;
+    color: #1f2937;
+    margin: 0;
+}
+
+/* -----------------------------------
+   SIDEBAR PREMIUM STYLE
+----------------------------------- */
+.sidebar {
+    width: 270px;
+    height: 100vh;
+    background: linear-gradient(180deg, #1C8B5F 0%, #146C47 100%);
+    padding: 24px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    border-radius: 0 18px 18px 0;
+    box-shadow: 4px 0 12px rgba(0,0,0,0.15);
+}
+
+/* PROFILE BOX */
+.sidebar-profile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;     /* Horizontal center */
+    text-align: center;
+    margin-bottom: 30px;
+    padding: 20px 10px;
+}
+
+/* Foto profil */
+.sidebar-profile img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 10px;
+    border: 3px solid #ffffff33;
+}
+
+/* Nama */
+.sidebar-profile h3 {
+    font-size: 16px;
+    font-weight: 700;
+    margin: 6px 0 2px;
+}
+
+/* Email */
+.sidebar-profile p {
+    font-size: 13px;
+    opacity: 0.9;
+}
+
+/* MENU LIST */
+.sidebar-menu {
+    flex: 1;
+}
+
+.sidebar-menu a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 16px;
+    border-radius: 12px;
+    font-size: 15px;
+    margin-bottom: 8px;
+    color: #E8FFF4;
+    transition: 0.25s;
+}
+
+.sidebar-menu a i {
+    font-size: 18px;
+}
+
+/* HOVER */
+.sidebar-menu a:hover {
+    background: rgba(255, 255, 255, 0.15);
+    transform: translateX(4px);
+}
+
+/* ACTIVE (mengapung seperti contoh gambar) */
+.sidebar-menu a.active {
+    background: white;
+    color: #145C41;
+    font-weight: 600;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+    transform: translateX(6px);
+}
+
+/* LOGOUT BUTTON */
+.logout-btn {
+    padding: 12px 16px;
+    margin-top: auto;
+    background: rgba(255, 0, 0, 0.12);
+    border-radius: 12px;
+    font-size: 15px;
+    color: #ff9e9e;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transition: 0.2s;
+}
+
+.logout-btn:hover {
+    background: rgba(255, 50, 50, 0.25);
+    color: white;
+    transform: translateX(4px);
+}
+
+/* ---------------------------------------------------
+   MAIN CONTENT
+--------------------------------------------------- */
+.main-content {
+    flex: 1;
+    padding: 40px;
+}
+
+.page-title {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.page-subtitle {
+    font-size: 15px;
+    color: #6b7280;
+    margin-bottom: 32px;
+}
+
+/* ---------------------------------------------------
+   DASHBOARD CARDS
+--------------------------------------------------- */
+.card {
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 22px;
+    border: 1px solid #D9F0E4;
+    box-shadow: 0px 2px 6px rgba(0,0,0,0.05);
+    text-align: center;
+}
+
+.card-value {
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.card-title {
+    font-size: 14px;
+    color: #6b7280;
+}
+
+/* WARNA CARD */
+.card-green { color: #1C8B5F; }
+.card-blue { color: #2563eb; }
+.card-yellow { color: #c9a000; }
+
+/* ---------------------------------------------------
+   TABLE STYLE
+--------------------------------------------------- */
+.table-wrapper {
+    background: white;
+    padding: 20px;
+    border-radius: 14px;
+    border: 1px solid #D9F0E4;
+    box-shadow: 0px 2px 6px rgba(0,0,0,0.05);
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table th {
+    text-align: left;
+    padding: 12px;
+    background: #E9FFF4;
+    color: #1C8B5F;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+table td {
+    padding: 12px;
+    font-size: 14px;
+    border-top: 1px solid #E5E7EB;
+}
+
+/* TABLE BUTTONS */
+.table-actions button {
+    padding: 6px 12px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.btn-approve { background: #1C8B5F; color: white; }
+.btn-reject { background: #dc2626; color: white; }
+.btn-view   { background: #2563eb; color: white; }
+
+/* ---------------------------------------------------
+   FORM STYLE
+--------------------------------------------------- */
+.form-card {
+    background: white;
+    padding: 28px;
+    border-radius: 14px;
+    border: 1px solid #D9F0E4;
+}
+
+.form-group { margin-bottom: 18px; }
+
+.form-label {
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 6px;
+    display: block;
+}
+
+.form-input,
+.form-select,
+.form-textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #D1D5DB;
+    border-radius: 10px;
+    outline: none;
+    font-size: 14px;
+}
+
+.form-input:focus,
+.form-select:focus,
+.form-textarea:focus {
+    border-color: #1C8B5F;
+    box-shadow: 0 0 0 1px #1C8B5F;
+}
+
+/* BUTTON FORM */
+.btn-primary {
+    background: #1C8B5F;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-primary:hover {
+    background: #15734c;
+
+}
+
+.btn-detail {
+    background: #2563eb;
+    color: white;
+    padding: 6px 14px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: .2s;
+}
+
+.btn-detail:hover {
+    background: #1e4fc7;
+    transform: translateY(-1px);
+}
+
+
+/* ---------------------------------------------------
+   BADGES STATUS
+--------------------------------------------------- */
+.status {
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.status-selesai {
+    background: #D1FADF;
+    color: #067647;
+}
+
+.status-proses {
+    background: #FEF9C3;
+    color: #854D0E;
+}
+
+.status-pending {
+    background: #FFE4E6;
+    color: #b91c1c;
+}
+
+/* ---------------------------------------------------
+   CHART + BOX
+--------------------------------------------------- */
+.chart-box {
+    background: #f8fafc;
+    height: 260px;
+    border-radius: 16px;
+    border: 1px solid #e5e7eb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #9ca3af;
+}
+.menu {
+    padding: 12px 18px;
+    border-radius: 12px;
+    transition: 0.2s;
+}
+
+.menu:hover {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.menu.active {
+    background: white;
+    color: #1f8a5a;
+    font-weight: 600;
+}
+
+/* ===========================
+   DASHBOARD LAYOUT FIX
+=========================== */
+
+/* Wrapper keseluruhan */
+.dashboard-wrapper {
+    display: flex;
+    min-height: 100vh;
+    width: 100%;
+    background: #f6f5ee;
+}
+
+/* Sidebar sudah ada di layout.css, tidak diubah */
+
+/* MAIN CONTENT */
+.dashboard-main {
+    flex: 1;
+    background: white;
+    border-radius: 20px 0 0 20px;
+    padding: 32px;
+    margin: 20px;
+    overflow-y: auto;
+}
+
+/* Title */
+.page-title {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.page-subtitle {
+    color: #6b7280;
+    font-size: 15px;
+    margin-bottom: 24px;
+}
+
+/* ======= GRID FOR CARDS ======= */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+}
+
+/* CARD */
+.card {
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 20px;
+    text-align: center;
+    font-size: 26px;
+    font-weight: 700;
+    border: 1px solid #D9F0E4;
+    box-shadow: 0px 2px 6px rgba(0,0,0,0.05);
+}
+
+.card span {
+    display: block;
+    font-size: 14px;
+    color: #6b7280;
+    font-weight: 500;
+    margin-top: 4px;
+}
+
+/* ===== GRID FOR CHARTS ===== */
+.chart-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+    margin-top: 32px;
+}
+
+/* Chart box */
+.chart-box {
+    background: #f8fafc;
+    height: 260px;
+    border-radius: 16px;
+    border: 1px solid #e5e7eb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 16px;
+}
